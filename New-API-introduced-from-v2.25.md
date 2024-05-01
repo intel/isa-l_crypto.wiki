@@ -122,3 +122,13 @@ Multi-hash SHA256:
 | mh_sha256_init     | isal_mh_sha256_init     |
 | mh_sha256_update   | isal_mh_sha256_update   |
 | mh_sha256_finalize | isal_mh_sha256_finalize |
+
+Rolling hash:
+
+| Old API  | New API |
+| -------- | ------- |
+| rolling_hash2_reset    | isal_rolling_hash2_reset    |
+| rolling_hash2_init     | isal_rolling_hash2_init     |
+| rolling_hash2_run      | isal_rolling_hash2_run      |
+| rolling_hashx_mask_gen | isal_rolling_hashx_mask_gen |
+
